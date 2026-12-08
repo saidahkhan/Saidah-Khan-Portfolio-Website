@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saidah Khan Portfolio - Home</title>
+      <title>My Page Title</title>
+  <link rel="icon" type="image/x-icon" href="C:\Users\User\Downloads\Telegram Desktop\ciklun.jpg">
+    <!-- This links your HTML to the CSS file in the 'css' folder -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+p {
+  background-image: url('https://www.google.com/imgres?q=blue%20aesthetic%20wallpaper&imgurl=https%3A%2F%2Fimg.magnific.com%2Ffree-vector%2Fhand-painted-watercolour-winter-floral-background_1048-17341.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&imgrefurl=https%3A%2F%2Fwww.magnific.com%2Fvectors%2Fwallpaper-blue-aesthetic&docid=6q0X5h8QLbDO6M&tbnid=zoTHP3TMVtEqpM&vet=12ahUKEwi5w-Pa-oGYAxXQWXADHSfxBYc4ChCc8A56BQi3ARAA..i&w=740&h=524&hcb=2&ved=2ahUKEwi5w-Pa-oGYAxXQWXADHSfxBYc4ChCc8A56BQi3ARAA');
+}
+</style>
+</head>
+<body onload="startTime()">
+
+    <div class="live-datetime-box" aria-live="polite">
+    <span id="live-date">Loading date...</span>
+    <span class="datetime-divider">•</span>
+    <span id="live-time">00:00:00</span>
+</div>
+
+    <!-- Header & Butterfly Theme Banner -->
+    <header>
+        <div class="butterfly-icon">🦋</div>
+        <h1>Saidah Khan Portfolio</h1>
+        <p class="tagline">Welcome to my digital space — Information Management Student</p>
+    </header>
+
+    <!-- Navigation Menu (Local Links to other pages) -->
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        <section class="welcome-card">
+            <h2>Hello, I'm Saidah! <span class="butterfly-inline">🦋</span></h2>
+            <p>
+                I am currently a Semester 5 student of Information Management studies at Universiti Teknologi MARA (UiTM). 
+                This personal website is crafted as part of my <strong>IMD318 Individual Project</strong> 
+                Explore the links above to learn more about my background, academic journey, family, and photo gallery.
+            </p>
+            
+        </section>
+    </main>
+
+<!-- 3 Random Life Videos Section -->
+        <section class="life-videos-section">
+            <h2>Random Snapshots of My Life <span class="butterfly-inline">🦋</span></h2>
+            <p class="life-videos-subtitle">A few moments that makes me happy.</p>
+
+            <div class="life-videos-grid">
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/haydar.mp4" type="video/mp4">
+                    </video>
+                    <h3>With Haydar Khan!</h3>
+                </article>
+
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/libb.mp4" type="video/mp4">
+                    </video>
+                    <h3>LIBB D-Day moment with Mom & Dad!</h3>
+                </article>
+
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/random.mp4" type="video/mp4">
+                    </video>
+                    <h3>Night at Segamat!</h3>
+                </article>
+
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/minum.mp4" type="video/mp4">
+                    </video>
+                    <h3>With My Fav Drink!</h3>
+                </article>
+
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/airport.mp4" type="video/mp4">
+                    </video>
+                    <h3>Arrived at KLIA 2 from Surabaya!</h3>
+                </article>
+
+                <article class="life-video-card">
+                    <video controls preload="metadata">
+                        <source src="videos/makan.mp4" type="video/mp4">
+                    </video>
+                    <h3>Cafe Hunting with Sisters!</h3>
+                </article>
+            </div>
+        </section>
+
+<script>
+    function startTime() {
+        const dateEl = document.getElementById("live-date");
+        const timeEl = document.getElementById("live-time");
+        if (!dateEl || !timeEl) return;
+
+        function updateClock() {
+            const now = new Date();
+
+            dateEl.textContent = now.toLocaleDateString(undefined, {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+
+            timeEl.textContent = now.toLocaleTimeString(undefined, {
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit"
+            });
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    }
+</script>
+
+    <!-- Statement of Responsibility / Ownership Footer -->
+    <footer>
+        <p>&copy; 2026 Saidah Khan. All rights reserved.</p>
+        <p>This website is created entirely by Saidah Khan for academic purposes under IMD318.</p>
+    </footer>
+
+</body>
+</html>
